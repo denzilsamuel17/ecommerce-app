@@ -1,0 +1,81 @@
+/* Full page background */
+.auth-wrapper {
+  height: 100vh;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.auth-card {
+  background: white;
+  padding: 40px;
+  width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Headings */
+.auth-card h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.auth-card h3 {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+/* Inputs */
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Red Button */
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  background: #e60023;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-btn:hover {
+  background: #cc001f;
+}
+
+/* Error */
+.error-text {
+  color: red;
+  margin-top: 10px;
+}
+
+/* Bottom text */
+.switch-text {
+  margin-top: 20px;
+}
+
+.switch-text span {
+  color: #e60023;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Brand Title */
+.brand-title {
+  font-size: 36px;
+  font-weight: bold;
+  color: #e60023;
+  margin-bottom: 10px;
+}

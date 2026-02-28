@@ -1,0 +1,52 @@
+.orders-page {
+  padding: 40px;
+}
+
+.orders-page h1 {
+  margin-bottom: 30px;
+}
+
+.order-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-items {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #eee;
+}
+
+.order-item {
+  margin-bottom: 8px;
+}
+
+.order-footer {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Status badges */
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.pending { background: orange; }
+.confirmed { background: #007bff; }
+.shipped { background: purple; }
+.delivered { background: green; }
+.cancelled { background: red; }
